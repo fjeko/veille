@@ -61,10 +61,10 @@ Si Florian ajoute une ligne `alerte <adresse>` ci-dessous (flux Google Alerts au
    - les articles hors sujet : finance, levées de fonds, Bourse, résultats d'entreprises, nominations, publicités, jeux, grand public ;
    - les tutoriels sans actualité, les simples numéros de version mineure (ex. OpenTofu 1.13.11) sauf si la version apporte un vrai changement ;
    - les pages payantes ou impossibles à lire en entier.
-4. Retenir **3 à 5 articles au total pour la semaine** (tous sujets confondus), **2 au maximum par sujet** :
-   seulement les plus utiles pour un futur administrateur systèmes et réseaux. Mieux vaut 3 très bons articles
-   que 5 moyens ; un sujet peut n'en avoir aucun si rien n'est vraiment pertinent cette semaine.
-   Préférer le français, l'anglais est accepté.
+4. Pour **chaque sujet**, retenir **3 ou 4 articles** cette semaine, les plus utiles pour un futur administrateur
+   systèmes et réseaux. **5 au maximum**, seulement si le cinquième vaut vraiment le coup. Si la semaine est pauvre
+   sur un sujet, en retenir **au moins 2** parmi les flux de la liste (jamais d'article hors sujet ni hors liste
+   pour atteindre ce nombre). Préférer le français, l'anglais est accepté.
 5. **Lire chaque article retenu en entier** avant d'écrire quoi que ce soit.
 6. Ajouter chaque article à la fin de `articles` avec exactement ces champs :
    `sujet`, `titre` (titre exact de la page), `source` (nom du site), `type_source`, `langue` (`fr` ou `en`),
@@ -81,7 +81,7 @@ Si Florian ajoute une ligne `alerte <adresse>` ci-dessous (flux Google Alerts au
    « Veille du JJ mois AAAA ». Le dépôt est **public** : sa description, en français, contient **uniquement** :
    - pour chaque sujet et chaque article : le titre sous forme de lien Markdown simple `[titre](https://...)`
      (sans accents graves autour de l'adresse), la source et son type, la date ;
-   - les sujets sans article cette semaine, les flux inaccessibles et les articles écartés qui méritent d'être signalés ;
+   - les sujets où il y a eu moins de 3 articles, les flux inaccessibles et les articles écartés qui méritent d'être signalés ;
    - ce rappel : « Lis chaque article, réécris les résumés avec tes mots si besoin et écris ce que tu en retiens
      (champ `retenu`) avant de valider. »
    Rien d'autre sur GitHub : ni commentaire, ni avis, ni texte rédigé pour Florian.
