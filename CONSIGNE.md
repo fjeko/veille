@@ -64,7 +64,8 @@ Si Florian ajoute une ligne `alerte <adresse>` ci-dessous (flux Google Alerts au
 4. Pour **chaque sujet**, retenir **3 ou 4 articles** cette semaine, les plus utiles pour un futur administrateur
    systèmes et réseaux. **5 au maximum**, seulement si le cinquième vaut vraiment le coup. Si la semaine est pauvre
    sur un sujet, en retenir **au moins 2** parmi les flux de la liste (jamais d'article hors sujet ni hors liste
-   pour atteindre ce nombre). Préférer le français, l'anglais est accepté.
+   pour atteindre ce nombre). S'il n'y a vraiment **aucun** article pertinent, n'en ajouter aucun : c'est permis,
+   la page affiche alors « C'est bien calme en ce moment sur ce sujet ». Préférer le français, l'anglais est accepté.
 5. **Lire chaque article retenu en entier** avant d'écrire quoi que ce soit.
 6. Ajouter chaque article à la fin de `articles` avec exactement ces champs :
    `sujet`, `titre` (titre exact de la page), `source` (nom du site), `type_source`, `langue` (`fr` ou `en`),
