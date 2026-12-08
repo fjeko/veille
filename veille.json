@@ -40,8 +40,8 @@
         }
       ],
       "bilan": {
-        "texte": "",
-        "date": ""
+        "texte": "Pour ce premier mois de veille, ce qui ressort, c'est la vitesse : des failles exploitées avant même leur correctif (Exchange) ou notées 10 sur 10 (TeamViewer). J'ai aussi compris que la sécurité n'est pas qu'une affaire technique : l'hameçonnage reste la première porte d'entrée, et NIS 2 va obliger beaucoup d'organisations à s'organiser. Je prends l'habitude de lire les alertes du CERT-FR chaque semaine.",
+        "date": "2026-12-08"
       }
     },
     {
@@ -76,8 +76,8 @@
         }
       ],
       "bilan": {
-        "texte": "",
-        "date": ""
+        "texte": "L'IA est partout, dans les budgets comme dans les outils, mais beaucoup d'articles disent la même chose : il faut un humain qui vérifie, et donner aux IA le moins de droits possible. Comme je débute, je retiens aussi que les postes juniors vont changer, et qu'il faudra savoir travailler avec ces outils sans leur faire une confiance aveugle.",
+        "date": "2026-12-08"
       }
     },
     {
@@ -124,8 +124,8 @@
         }
       ],
       "bilan": {
-        "texte": "",
-        "date": ""
+        "texte": "Le marché de la virtualisation bouge beaucoup depuis le rachat de VMware, et Proxmox et Nutanix en profitent. Côté automatisation, le message est clair : automatiser, oui, mais avec des règles, des tests et un retour en arrière prévu. J'aimerais tester Proxmox par moi-même dans les prochains mois.",
+        "date": "2026-12-08"
       }
     }
   ],
@@ -140,7 +140,7 @@
       "ajoute_le": "2026-12-08",
       "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
       "resume": "Le CERT-FR alerte sur une faille d'Exchange Server, activement exploitée : un attaquant peut piéger un courriel qui s'exécute quand la victime l'ouvre dans Outlook Web Access. Le correctif n'était pas encore sorti ; en attendant, il faut vérifier que la protection d'urgence d'Exchange est bien active. Les anciennes versions 2016 et 2019, plus supportées, restent vulnérables.",
-      "retenu": "",
+      "retenu": "Ce qui me frappe, c'est que la faille était déjà exploitée avant qu'un correctif existe. Savoir appliquer une protection temporaire en attendant fait donc partie du métier. Et garder des serveurs dans une version qui n'est plus suivie, c'est prendre un vrai risque.",
       "archive": false
     },
     {
@@ -153,7 +153,7 @@
       "ajoute_le": "2026-12-08",
       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-365-une-campagne-de-phishing-compromet-305-organisations",
       "resume": "Des pirates piègent des utilisateurs avec un faux code de connexion, puis enregistrent leurs propres appareils dans Entra ID (l'annuaire de Microsoft 365). Ils gardent ainsi l'accès même après un changement de mot de passe. Il faut donc aussi supprimer ces appareils, couper les sessions ouvertes et limiter qui peut enregistrer un appareil.",
-      "retenu": "",
+      "retenu": "Je pensais naïvement qu'un changement de mot de passe suffisait après un piratage. En fait non : si l'attaquant a enregistré son propre appareil, il reste dans la place. Bon à savoir pour le support : vérifier aussi les appareils et les sessions ouvertes.",
       "archive": false
     },
     {
@@ -166,7 +166,7 @@
       "ajoute_le": "2026-12-08",
       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-la-bretagne-mobilise-ses-experts-cyber-pour-accompagner-1-700-etablissements",
       "resume": "La directive européenne NIS 2 va imposer de nouvelles obligations de cybersécurité à de nombreuses organisations : s'enregistrer auprès de l'ANSSI, gérer les risques et déclarer les incidents graves. Le projet de loi qui la transpose a été adopté en première lecture le 17 novembre 2026. En Bretagne, une tournée de rendez-vous gratuits aide environ 1 700 établissements à s'y préparer.",
-      "retenu": "",
+      "retenu": "On entend parler de NIS 2 partout en ce moment, et je commence à comprendre ce que ça change concrètement : beaucoup plus d'organisations vont devoir prendre la sécurité au sérieux. Ça veut sûrement dire plus de besoins en techniciens dans les années qui viennent.",
       "archive": false
     },
     {
@@ -179,7 +179,7 @@
       "ajoute_le": "2026-12-08",
       "lien": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/cp-etude-2026-cybersecurite-collectivites",
       "resume": "Une enquête auprès de 2 830 élus et agents de communes de moins de 25 000 habitants montre que 59 % se sentent mal préparés à une cyberattaque et que 71 % consacrent moins de 1 000 € par an à la sécurité. L'hameçonnage est la première cause d'incident, et 65 % utilisent des appareils personnels pour travailler. Un guide pratique pour les communes rurales est publié avec l'Association des maires de France.",
-      "retenu": "",
+      "retenu": "Moins de 1 000 € par an pour la sécurité, et des agents qui travaillent sur leur ordinateur perso… Dans les petites communes, il n'y a souvent personne pour s'occuper de l'informatique. Je retiens surtout que l'hameçonnage reste la première cause : la sensibilisation compte autant que la technique.",
       "archive": false
     },
     {
@@ -192,7 +192,7 @@
       "ajoute_le": "2026-12-08",
       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-les-agents-ia-prennent-le-controle-du-cloud-plus-vite-que-les-entreprises-ne-securisent-leurs-acces",
       "resume": "Selon une étude de Palo Alto Networks auprès de 2 800 entreprises, presque toutes confient déjà des tâches à des agents IA, et 73 % les laissent modifier des configurations ou la production. Souvent, ces agents agissent sous le compte d'un employé, si bien que 40 % des entreprises ne savent pas retracer ce qu'ils ont fait. L'article conseille de donner à chaque agent son propre compte, avec des droits limités et un responsable humain.",
-      "retenu": "",
+      "retenu": "L'idée qu'un agent IA travaille avec le compte d'un employé me met mal à l'aise : si on ne sait pas qui a fait quoi, on ne peut rien corriger. Donner à chaque agent son propre compte, avec le minimum de droits, ça rejoint le principe du moindre privilège, que je vois revenir partout.",
       "archive": false
     },
     {
@@ -205,7 +205,7 @@
       "ajoute_le": "2026-12-08",
       "lien": "https://www.silicon.fr/emploi-formation-1373/ia-workday-lance-un-collectif-pour-repenser-les-postes-230908",
       "resume": "Workday estime que 50 à 60 % des tâches qui servent à former les débutants pourraient être automatisées par l'IA. Avec France Travail, des écoles et des entreprises, il lance un collectif pour repenser les premiers emplois, le recrutement et le tutorat. Les premières recommandations sont prévues pour juin 2027.",
-      "retenu": "",
+      "retenu": "Cet article me concerne directement : je vais arriver sur le marché comme débutant, justement sur le genre de tâches que l'IA pourrait reprendre. Je le prends comme un signal : il faudra montrer qu'on sait comprendre et vérifier, pas seulement exécuter.",
       "archive": false
     },
     {
@@ -218,7 +218,7 @@
       "ajoute_le": "2026-12-08",
       "lien": "https://www.silicon.fr/data-ia-1372/pwc-l-ia-en-tete-des-budgets-it-mais-6-en-mesurent-la-valeur-230866",
       "resume": "Trois quarts des 705 dirigeants informatiques interrogés par PwC veulent faire de l'IA leur priorité d'investissement dans les 12 à 18 mois. Pourtant, seules 6 % des organisations relient ces dépenses à ce qu'elles rapportent vraiment, et la qualité des données reste le premier frein. Les réponses sont déclaratives et ne donnent pas de chiffres propres à la France.",
-      "retenu": "",
+      "retenu": "Tout le monde investit dans l'IA, mais presque personne ne sait si ça rapporte vraiment. Ça me rappelle de garder un peu de recul face à l'effet de mode. Et le problème de la qualité des données revient encore.",
       "archive": false
     },
     {
@@ -231,7 +231,7 @@
       "ajoute_le": "2026-12-08",
       "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-l-usage-fait-l-adhesion-pas-la-confiance",
       "resume": "Une étude sur plus de 26 000 salariés montre que plus on utilise l'IA, plus on l'accepte : 96 % des grands utilisateurs la trouvent utile. Mais un tiers seulement fait confiance à ses résultats. Des règles d'usage claires et le soutien de l'équipe comptent davantage que la simple formation à l'outil.",
-      "retenu": "",
+      "retenu": "Ça me parle : plus j'utilise l'IA, plus je la trouve pratique, mais je vérifie quand même ce qu'elle me répond. Je retiens que des règles claires dans l'équipe comptent plus que la formation à l'outil.",
       "archive": false
     },
     {
@@ -244,7 +244,7 @@
       "ajoute_le": "2026-12-08",
       "lien": "https://forum.proxmox.com/threads/proxmox-virtual-environment-9-3-released.187799/",
       "resume": "Proxmox VE, l'alternative libre à VMware, sort en version 9.3, basée sur Debian 13. Elle simplifie surtout le stockage partagé entre plusieurs serveurs et la gestion du réseau depuis l'interface web. L'annonce rappelle que la version 8 n'a plus de correctifs de sécurité depuis août 2026 : les serveurs encore en version 8 doivent être mis à jour.",
-      "retenu": "",
+      "retenu": "Proxmox revient souvent quand on parle d'alternative à VMware, et c'est un outil que j'aimerais vraiment prendre en main. Le point le plus important pour moi : la version 8 n'a plus de correctifs de sécurité, donc il faut planifier les mises à jour.",
       "archive": false
     },
     {
@@ -257,7 +257,7 @@
       "ajoute_le": "2026-12-08",
       "lien": "https://www.silicon.fr/cloud-1370/nutanix-element-230885",
       "resume": "Nutanix, concurrent de VMware, annonce pour début 2027 « Nutanix Element », une offre pour les petites infrastructures (jusqu'à 4 serveurs). Elle s'administre sur place et le premier niveau de support passe par les revendeurs. L'article la compare aux offres d'entrée de gamme de VMware et de Nutanix lui-même.",
-      "retenu": "",
+      "retenu": "Je découvre Nutanix avec cet article. Je retiens que depuis le rachat de VMware, les concurrents se battent pour récupérer les petites entreprises : le marché de la virtualisation bouge beaucoup en ce moment.",
       "archive": false
     },
     {
@@ -270,7 +270,7 @@
       "ajoute_le": "2026-12-08",
       "lien": "https://devblogs.microsoft.com/powershell/powershell-7-coming-to-windows/",
       "resume": "La prochaine version de Windows intégrera PowerShell 7, à côté de l'ancien Windows PowerShell 5.1, sans casser les scripts existants. Quelques cas ne fonctionnent pas encore, notamment les scripts lancés avec le compte SYSTEM, comme beaucoup de tâches planifiées. Microsoft conseille de tester ses scripts sous PowerShell 7 avant de basculer.",
-      "retenu": "",
+      "retenu": "Une bonne nouvelle pour ceux qui écrivent des scripts sous Windows. Mais je retiens surtout le conseil : tester ses scripts avant de changer de version, notamment les tâches planifiées. Changer sans vérifier, c'est le meilleur moyen de casser quelque chose sans s'en rendre compte.",
       "archive": false
     },
     {
@@ -283,7 +283,7 @@
       "ajoute_le": "2026-12-08",
       "lien": "https://www.lemagit.fr/conseil/Lautomatisation-IT-saccelere-mais-quid-de-la-gouvernance",
       "resume": "Automatiser sans règles, c'est aussi automatiser les erreurs. L'article propose de classer les scripts selon leur risque (collecter des journaux est peu risqué, modifier des droits ou le réseau l'est beaucoup) et de prévoir pour chacun un responsable et un retour en arrière testé. C'est un article de conseil, sans procédure technique précise.",
-      "retenu": "",
+      "retenu": "« Automatiser les erreurs », je n'y avais jamais pensé, mais c'est logique. Classer les scripts selon ce qu'ils peuvent casser et toujours prévoir un retour en arrière, ça me paraît simple et utile, même pour de petits scripts.",
       "archive": false
     },
     {
@@ -296,7 +296,7 @@
       "ajoute_le": "2026-12-08",
       "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/",
       "resume": "Le CERT-FR résume chaque semaine les failles les plus importantes. Ce bulletin de la semaine 49 (du 30 novembre au 6 décembre 2026) liste dans un tableau les failles critiques de Microsoft Azure API Management, Cisco, HPE Aruba Networking, Synology DSM, Tenable, IBM AIX et OpenOffice, avec leur gravité et si elles sont déjà exploitées. Il rappelle qu'il ne remplace pas la lecture de tous les avis du CERT-FR pour décider quels correctifs appliquer en priorité.",
-      "retenu": "",
+      "retenu": "Je découvre ce bulletin hebdomadaire et je le trouve pratique pour avoir une vue d'ensemble des failles importantes de la semaine. Je compte le lire chaque lundi, même si je ne connais pas encore tous les produits cités.",
       "archive": false
     },
     {
@@ -309,7 +309,7 @@
       "ajoute_le": "2026-12-08",
       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-et-mozilla-accelerent-l-abandon-de-p-256-apres-l-alerte-de-la-nsa",
       "resume": "Après une mise en garde de la NSA sur des avancées possibles contre certains systèmes de chiffrement, Google annonce que Chrome ne fera plus confiance, à partir du 15 mars 2027, aux autorités de certification qui utilisent des clés ECDSA P-256. Mozilla prévoit de privilégier la courbe P-384 et recommande d'automatiser le renouvellement des certificats. Les administrateurs doivent vérifier les chaînes de certification de leurs services, mais un site dont le certificat utilise P-256 n'est pas automatiquement concerné.",
-      "retenu": "",
+      "retenu": "Article assez technique pour moi, je ne maîtrise pas encore les algorithmes de chiffrement. Ce que je retiens : les règles autour des certificats changent, d'où l'intérêt d'automatiser leur renouvellement plutôt que de le faire à la main.",
       "archive": false
     },
     {
@@ -322,7 +322,7 @@
       "ajoute_le": "2026-12-08",
       "lien": "https://next.ink/272445/lanssi-pousse-a-muscler-la-gouvernance-open-source-pour-augmenter-la-securite/",
       "resume": "À partir d'une enquête menée auprès de 198 entités de secteurs critiques, l'ANSSI constate que l'open source est très utilisé mais que la plupart des organisations n'ont ni responsable ni service dédié pour le piloter, et que seules 25 % ont un budget pour sa sécurisation. Elle les invite à définir une stratégie, clarifier les rôles et tenir un inventaire des logiciels libres utilisés. L'article rappelle qu'open source ne veut pas dire sécurisé.",
-      "retenu": "",
+      "retenu": "Je pensais un peu que « logiciel libre » voulait dire « plus sûr » : l'article dit clairement que non. Savoir quels logiciels on utilise, avec un inventaire, c'est la base pour pouvoir les mettre à jour.",
       "archive": false
     },
     {
@@ -335,7 +335,7 @@
       "ajoute_le": "2026-12-08",
       "lien": "https://next.ink/brief-article/teamviewer-corrige-une-faille-tres-serieuse-et-appelle-a-une-mise-a-jour-immediate/",
       "resume": "TeamViewer a publié le 7 décembre un correctif pour une faille critique (CVE-2026-125690, notée 10/10) qui permet d'exécuter du code à distance sur un appareil vulnérable. L'éditeur ne signale aucune exploitation pour l'instant et recommande de mettre à jour tout de suite, ou d'arrêter le logiciel en attendant, et de prévoir des mises à jour quotidiennes sur les appareils gérés.",
-      "retenu": "",
+      "retenu": "TeamViewer est très utilisé pour l'assistance à distance, donc une faille notée 10 sur 10, c'est sérieux. Je retiens que si on ne peut pas mettre à jour tout de suite, on peut au moins arrêter le logiciel en attendant.",
       "archive": false
     },
     {
@@ -348,7 +348,7 @@
       "ajoute_le": "2026-12-08",
       "lien": "https://www.silicon.fr/data-ia-1372/fuites-de-donnees-des-ia-la-cnil-et-l-anssi-publient-paname-230970",
       "resume": "La CNIL, l'Inria, le PEReN et l'ANSSI publient la première version de PANAME, une bibliothèque libre qui teste si un modèle d'IA a mémorisé des données personnelles pendant son entraînement. Elle découpe l'audit en cinq étapes, jusqu'à un rapport, et peut s'appliquer à des modèles locaux ou accessibles par API. Un résultat négatif n'exclut pas tout risque de fuite.",
-      "retenu": "",
+      "retenu": "Je ne savais pas qu'un modèle d'IA pouvait retenir des données personnelles utilisées pour l'entraîner. C'est intéressant de voir la CNIL et l'ANSSI travailler ensemble sur un outil libre pour le vérifier.",
       "archive": false
     },
     {
@@ -361,7 +361,7 @@
       "ajoute_le": "2026-12-08",
       "lien": "https://www.lemondeinformatique.fr/donnees-ia/microsoft-ouvre-copilot-code-aux-testeurs-windows-aux-etats-unis-et-au-canada",
       "resume": "Microsoft ouvre en préversion Copilot Code, un outil intégré à l'application Copilot pour Windows qui génère des applications et des scripts à partir de demandes en langage naturel. Il propose trois modes d'autonomie et un environnement isolé, mais l'article souligne que le code produit peut contenir des erreurs et que créer des logiciels hors des circuits habituels pose des questions de maintenance, de sécurité et de gouvernance.",
-      "retenu": "",
+      "retenu": "Créer des scripts en décrivant ce qu'on veut, c'est tentant, surtout quand on débute. Mais si personne ne relit le code ni ne sait le maintenir, ça peut vite devenir un problème. Il faut garder un humain derrière.",
       "archive": false
     },
     {
@@ -374,7 +374,7 @@
       "ajoute_le": "2026-12-08",
       "lien": "https://next.ink/272438/comment-next-teste-les-ia-qui-generent-du-code-script-rust-piege-assembleur-debug/",
       "resume": "Le journaliste explique comment la rédaction teste les IA qui écrivent du code, malgré des réponses qui varient d'une fois sur l'autre. Les tests comprennent un énoncé piégé en Rust, un script d'installation de serveur VPS vérifié sur des machines virtuelles, la création d'un système minimal en assembleur et la recherche de bugs ajoutés dans une application de 42 000 lignes. Chaque résultat est noté sur 100 et relu par un humain.",
-      "retenu": "",
+      "retenu": "J'aime bien la méthode : des tests précis, des vérifications sur de vraies machines virtuelles et une relecture humaine. Ça montre qu'on ne peut pas juger une IA sur une seule réponse.",
       "archive": false
     },
     {
@@ -387,7 +387,7 @@
       "ajoute_le": "2026-12-08",
       "lien": "https://virtualizationreview.com/articles/2026/12/07/microsoft-makes-the-case-against-fully-autonomous-ai-agents-in-cloud-operations.aspx",
       "resume": "Un ingénieur de Microsoft recommande de laisser l'IA analyser l'infrastructure et proposer des solutions, mais de confier l'exécution à du code classique qui applique les règles de sécurité et demande l'accord d'un humain pour les changements en production. L'article y voit un compromis entre l'automatisation traditionnelle et les agents entièrement autonomes, avec des exemples sur les machines virtuelles, Kubernetes, le réseau et l'infrastructure as code.",
-      "retenu": "",
+      "retenu": "Ça rejoint l'article sur les agents dans le cloud : laisser l'IA proposer, mais garder un humain pour valider les changements importants. Ça me paraît le bon équilibre, surtout en production.",
       "archive": false
     }
   ]
