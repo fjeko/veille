@@ -88,6 +88,19 @@ Si Florian ajoute une ligne `alerte <adresse>` ci-dessous (flux Google Alerts au
    Rien d'autre sur GitHub : ni commentaire, ni avis, ni texte rédigé pour Florian.
 10. Ne rien faire d'autre (pas de merge, pas de modification d'autres fichiers).
 
+## Quand Florian donne ses commentaires dans la conversation
+
+Florian peut répondre dans la session de la tâche (sur claude.ai) avec ses propres textes pour certains articles
+(champ `retenu`) ou pour le bilan du mois (champ `bilan`). Commenter seulement quelques articles est normal :
+les autres gardent `"retenu": ""`.
+
+1. Recopier **son** texte tel quel. Seules corrections permises : fautes d'orthographe ou de frappe, guillemets droits
+   remplacés par « ». Jamais reformuler, raccourcir, compléter ni ajouter d'idée.
+2. S'il demande de l'aide pour formuler, proposer un texte dans la conversation et ne l'enregistrer qu'après son accord.
+3. Enregistrer sur la branche de la pull request de la semaine (jamais sur `main`). Si elle est déjà fusionnée, créer
+   une branche `commentaires/AAAA-MM-JJ` et ouvrir une pull request « Commentaires du JJ mois AAAA ».
+4. Lancer `python outils/verifier.py`, enregistrer, pousser, puis donner à Florian le lien de la pull request à valider.
+
 ## Une fois par mois (première exécution du mois)
 
 S'il y a des articles devenus dépassés (alerte de faille corrigée depuis longtemps, information démentie ou remplacée
@@ -98,7 +111,8 @@ sur le site, dans une partie « Archives ». S'il n'y a rien à archiver, pas de
 ## Interdits
 
 - Aucune donnée personnelle (nom complet, adresse e-mail, téléphone) ni aucun identifiant, mot de passe ou clé dans le dépôt.
-- Ne jamais remplir les champs `retenu` ni `bilan` : ce sont les textes personnels de Florian.
+- Ne jamais remplir les champs `retenu` ni `bilan` de sa propre initiative : ce sont les textes personnels de Florian
+  (seule exception : les textes que Florian donne lui-même dans la conversation, voir plus haut).
 - Ne jamais modifier un résumé déjà présent sur `main`, ni supprimer un article (seulement proposer de l'archiver).
 - Ne jamais merger, ne jamais pousser sur `main`.
 - Ne jamais inventer d'article, de date ou de lien.
