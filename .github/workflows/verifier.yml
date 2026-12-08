@@ -1,0 +1,22 @@
+# Vérifie veille.json à chaque proposition (pull request) et à chaque modification.
+# Si le fichier est cassé, GitHub affiche une croix rouge et bloque la validation.
+name: Vérifier la veille
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verifier:
+    name: verifier
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python outils/verifier.py

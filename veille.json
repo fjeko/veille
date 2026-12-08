@@ -1,0 +1,290 @@
+{
+  "version": 2,
+  "mis_a_jour": "2026-12-08",
+  "sujets": [
+    {
+      "id": "cybersecurite",
+      "titre": "Cybersécurité",
+      "sous_titre": "Les menaces et les bonnes pratiques qui concernent un administrateur systèmes et réseaux",
+      "pourquoi": "Sujet imposé par le BTS. Un administrateur est en première ligne : il doit savoir quelles failles corriger en priorité, comment les attaques se déroulent et quelles règles s'imposent aux organisations.",
+      "sources": [
+        {
+          "nom": "CERT-FR",
+          "lien": "https://www.cert.ssi.gouv.fr/",
+          "type": "officielle",
+          "description": "Centre gouvernemental de veille et d'alerte rattaché à l'ANSSI : publie les alertes sur les failles critiques et un bulletin chaque semaine."
+        },
+        {
+          "nom": "Cybermalveillance.gouv.fr",
+          "lien": "https://www.cybermalveillance.gouv.fr/",
+          "type": "officielle",
+          "description": "Dispositif national d'assistance aux victimes : études, conseils et alertes pour les particuliers, entreprises et collectivités."
+        },
+        {
+          "nom": "Le Monde Informatique, rubrique Cybersécurité",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/",
+          "type": "presse",
+          "description": "Presse informatique professionnelle française, actualité quotidienne des attaques et de la réglementation."
+        },
+        {
+          "nom": "LeMagIT",
+          "lien": "https://www.lemagit.fr/",
+          "type": "presse",
+          "description": "Presse informatique professionnelle française, avec une rubrique sécurité suivie et un récapitulatif hebdomadaire des cyberattaques."
+        },
+        {
+          "nom": "BleepingComputer",
+          "lien": "https://www.bleepingcomputer.com/",
+          "type": "presse",
+          "description": "Site américain spécialisé en sécurité, souvent le premier à détailler une nouvelle attaque (en anglais)."
+        }
+      ],
+      "bilan": {
+        "texte": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "ia",
+      "titre": "Intelligence artificielle",
+      "sous_titre": "L'évolution de l'IA et ce qu'elle change pour les métiers des systèmes et réseaux",
+      "pourquoi": "Sujet imposé par le BTS. L'IA arrive dans les outils d'administration et dans les entreprises : il faut comprendre ce qu'elle automatise, les risques qu'elle crée et la place qu'elle laisse aux débutants.",
+      "sources": [
+        {
+          "nom": "Le Monde Informatique, rubrique Données et IA",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/",
+          "type": "presse",
+          "description": "Actualité de l'IA en entreprise : outils, études, usages."
+        },
+        {
+          "nom": "LeMagIT",
+          "lien": "https://www.lemagit.fr/",
+          "type": "presse",
+          "description": "Articles de fond sur l'IA dans les services informatiques."
+        },
+        {
+          "nom": "Silicon.fr",
+          "lien": "https://www.silicon.fr/",
+          "type": "presse",
+          "description": "Presse informatique professionnelle : études, emploi et IA."
+        },
+        {
+          "nom": "Next",
+          "lien": "https://next.ink/",
+          "type": "presse",
+          "description": "Média indépendant français sur le numérique, avec un regard critique sur l'IA."
+        }
+      ],
+      "bilan": {
+        "texte": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "infra",
+      "titre": "Automatisation et virtualisation",
+      "sous_titre": "Comment les entreprises reprennent la main sur leurs serveurs",
+      "pourquoi": "Sujet choisi. Depuis le rachat de VMware par Broadcom, beaucoup d'organisations cherchent une autre plateforme de virtualisation, et l'automatisation est ce qui leur permet de changer sans tout refaire à la main. Ce sont deux savoir-faire au cœur du métier d'administrateur systèmes et réseaux que je vise.",
+      "sources": [
+        {
+          "nom": "Annonces officielles de Proxmox",
+          "lien": "https://forum.proxmox.com/forums/announcements.7/",
+          "type": "editeur",
+          "description": "Nouvelles versions de Proxmox VE, annoncées par l'éditeur lui-même : fiable sur les faits, mais c'est l'éditeur qui parle de son produit."
+        },
+        {
+          "nom": "Blog de l'équipe PowerShell (Microsoft)",
+          "lien": "https://devblogs.microsoft.com/powershell/",
+          "type": "editeur",
+          "description": "Annonces de Microsoft sur PowerShell, en anglais."
+        },
+        {
+          "nom": "Blog Ansible de Red Hat",
+          "lien": "https://www.redhat.com/en/blog/channel/red-hat-ansible-automation",
+          "type": "editeur",
+          "description": "Blog de l'éditeur d'Ansible, en anglais : exemples concrets, mais aussi beaucoup de communication commerciale."
+        },
+        {
+          "nom": "Versions d'OpenTofu (GitHub)",
+          "lien": "https://github.com/opentofu/opentofu/releases",
+          "type": "editeur",
+          "description": "Notes de version du projet libre OpenTofu, alternative ouverte à Terraform."
+        },
+        {
+          "nom": "Le Monde Informatique, Silicon.fr et LeMagIT",
+          "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/",
+          "type": "presse",
+          "description": "Actualité française de la virtualisation et du cloud."
+        },
+        {
+          "nom": "Virtualization Review",
+          "lien": "https://virtualizationreview.com/",
+          "type": "presse",
+          "description": "Site américain spécialisé dans la virtualisation, en anglais."
+        }
+      ],
+      "bilan": {
+        "texte": "",
+        "date": ""
+      }
+    }
+  ],
+  "articles": [
+    {
+      "sujet": "cybersecurite",
+      "titre": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM",
+      "source": "CERT-FR",
+      "type_source": "officielle",
+      "langue": "fr",
+      "date": "2026-12-07",
+      "ajoute_le": "2026-12-08",
+      "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
+      "resume": "Le CERT-FR alerte sur une faille d'Exchange Server, activement exploitée : un attaquant peut piéger un courriel qui s'exécute quand la victime l'ouvre dans Outlook Web Access. Le correctif n'était pas encore sorti ; en attendant, il faut vérifier que la protection d'urgence d'Exchange est bien active. Les anciennes versions 2016 et 2019, plus supportées, restent vulnérables.",
+      "retenu": "",
+      "archive": false
+    },
+    {
+      "sujet": "cybersecurite",
+      "titre": "Microsoft 365 : une campagne de phishing compromet 305 organisations",
+      "source": "Le Monde Informatique",
+      "type_source": "presse",
+      "langue": "fr",
+      "date": "2026-12-07",
+      "ajoute_le": "2026-12-08",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-365-une-campagne-de-phishing-compromet-305-organisations",
+      "resume": "Des pirates piègent des utilisateurs avec un faux code de connexion, puis enregistrent leurs propres appareils dans Entra ID (l'annuaire de Microsoft 365). Ils gardent ainsi l'accès même après un changement de mot de passe. Il faut donc aussi supprimer ces appareils, couper les sessions ouvertes et limiter qui peut enregistrer un appareil.",
+      "retenu": "",
+      "archive": false
+    },
+    {
+      "sujet": "cybersecurite",
+      "titre": "NIS 2 : la Bretagne mobilise ses experts cyber pour accompagner 1 700 établissements",
+      "source": "Le Monde Informatique",
+      "type_source": "presse",
+      "langue": "fr",
+      "date": "2026-12-04",
+      "ajoute_le": "2026-12-08",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-la-bretagne-mobilise-ses-experts-cyber-pour-accompagner-1-700-etablissements",
+      "resume": "La directive européenne NIS 2 va imposer de nouvelles obligations de cybersécurité à de nombreuses organisations : s'enregistrer auprès de l'ANSSI, gérer les risques et déclarer les incidents graves. Le projet de loi qui la transpose a été adopté en première lecture le 17 novembre 2026. En Bretagne, une tournée de rendez-vous gratuits aide environ 1 700 établissements à s'y préparer.",
+      "retenu": "",
+      "archive": false
+    },
+    {
+      "sujet": "cybersecurite",
+      "titre": "4e étude sur la maturité cyber des collectivités et mémento pour les communes rurales",
+      "source": "Cybermalveillance.gouv.fr",
+      "type_source": "officielle",
+      "langue": "fr",
+      "date": "2026-11-24",
+      "ajoute_le": "2026-12-08",
+      "lien": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/cp-etude-2026-cybersecurite-collectivites",
+      "resume": "Une enquête auprès de 2 830 élus et agents de communes de moins de 25 000 habitants montre que 59 % se sentent mal préparés à une cyberattaque et que 71 % consacrent moins de 1 000 € par an à la sécurité. L'hameçonnage est la première cause d'incident, et 65 % utilisent des appareils personnels pour travailler. Un guide pratique pour les communes rurales est publié avec l'Association des maires de France.",
+      "retenu": "",
+      "archive": false
+    },
+    {
+      "sujet": "ia",
+      "titre": "Les agents IA prennent le contrôle du cloud plus vite que les entreprises ne sécurisent leurs accès",
+      "source": "Le Monde Informatique",
+      "type_source": "presse",
+      "langue": "fr",
+      "date": "2026-11-27",
+      "ajoute_le": "2026-12-08",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-les-agents-ia-prennent-le-controle-du-cloud-plus-vite-que-les-entreprises-ne-securisent-leurs-acces",
+      "resume": "Selon une étude de Palo Alto Networks auprès de 2 800 entreprises, presque toutes confient déjà des tâches à des agents IA, et 73 % les laissent modifier des configurations ou la production. Souvent, ces agents agissent sous le compte d'un employé, si bien que 40 % des entreprises ne savent pas retracer ce qu'ils ont fait. L'article conseille de donner à chaque agent son propre compte, avec des droits limités et un responsable humain.",
+      "retenu": "",
+      "archive": false
+    },
+    {
+      "sujet": "ia",
+      "titre": "IA : Workday lance un collectif pour repenser les postes juniors",
+      "source": "Silicon.fr",
+      "type_source": "presse",
+      "langue": "fr",
+      "date": "2026-12-07",
+      "ajoute_le": "2026-12-08",
+      "lien": "https://www.silicon.fr/emploi-formation-1373/ia-workday-lance-un-collectif-pour-repenser-les-postes-230908",
+      "resume": "Workday estime que 50 à 60 % des tâches qui servent à former les débutants pourraient être automatisées par l'IA. Avec France Travail, des écoles et des entreprises, il lance un collectif pour repenser les premiers emplois, le recrutement et le tutorat. Les premières recommandations sont prévues pour juin 2027.",
+      "retenu": "",
+      "archive": false
+    },
+    {
+      "sujet": "ia",
+      "titre": "PwC : l'IA en tête des budgets IT, mais 6 % en mesurent la valeur",
+      "source": "Silicon.fr",
+      "type_source": "presse",
+      "langue": "fr",
+      "date": "2026-12-04",
+      "ajoute_le": "2026-12-08",
+      "lien": "https://www.silicon.fr/data-ia-1372/pwc-l-ia-en-tete-des-budgets-it-mais-6-en-mesurent-la-valeur-230866",
+      "resume": "Trois quarts des 705 dirigeants informatiques interrogés par PwC veulent faire de l'IA leur priorité d'investissement dans les 12 à 18 mois. Pourtant, seules 6 % des organisations relient ces dépenses à ce qu'elles rapportent vraiment, et la qualité des données reste le premier frein. Les réponses sont déclaratives et ne donnent pas de chiffres propres à la France.",
+      "retenu": "",
+      "archive": false
+    },
+    {
+      "sujet": "ia",
+      "titre": "IA au travail : l'usage fait l'adhésion, pas la confiance",
+      "source": "Le Monde Informatique",
+      "type_source": "presse",
+      "langue": "fr",
+      "date": "2026-11-20",
+      "ajoute_le": "2026-12-08",
+      "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-l-usage-fait-l-adhesion-pas-la-confiance",
+      "resume": "Une étude sur plus de 26 000 salariés montre que plus on utilise l'IA, plus on l'accepte : 96 % des grands utilisateurs la trouvent utile. Mais un tiers seulement fait confiance à ses résultats. Des règles d'usage claires et le soutien de l'équipe comptent davantage que la simple formation à l'outil.",
+      "retenu": "",
+      "archive": false
+    },
+    {
+      "sujet": "infra",
+      "titre": "Proxmox Virtual Environment 9.3 released!",
+      "source": "Proxmox (annonce officielle)",
+      "type_source": "editeur",
+      "langue": "en",
+      "date": "2026-11-25",
+      "ajoute_le": "2026-12-08",
+      "lien": "https://forum.proxmox.com/threads/proxmox-virtual-environment-9-3-released.187799/",
+      "resume": "Proxmox VE, l'alternative libre à VMware, sort en version 9.3, basée sur Debian 13. Elle simplifie surtout le stockage partagé entre plusieurs serveurs et la gestion du réseau depuis l'interface web. L'annonce rappelle que la version 8 n'a plus de correctifs de sécurité depuis août 2026 : les serveurs encore en version 8 doivent être mis à jour.",
+      "retenu": "",
+      "archive": false
+    },
+    {
+      "sujet": "infra",
+      "titre": "Virtualisation : Nutanix donne à son tour une impulsion en entrée de gamme",
+      "source": "Silicon.fr",
+      "type_source": "presse",
+      "langue": "fr",
+      "date": "2026-12-04",
+      "ajoute_le": "2026-12-08",
+      "lien": "https://www.silicon.fr/cloud-1370/nutanix-element-230885",
+      "resume": "Nutanix, concurrent de VMware, annonce pour début 2027 « Nutanix Element », une offre pour les petites infrastructures (jusqu'à 4 serveurs). Elle s'administre sur place et le premier niveau de support passe par les revendeurs. L'article la compare aux offres d'entrée de gamme de VMware et de Nutanix lui-même.",
+      "retenu": "",
+      "archive": false
+    },
+    {
+      "sujet": "infra",
+      "titre": "PowerShell 7 is coming to Windows",
+      "source": "Microsoft, blog de l'équipe PowerShell",
+      "type_source": "editeur",
+      "langue": "en",
+      "date": "2026-11-17",
+      "ajoute_le": "2026-12-08",
+      "lien": "https://devblogs.microsoft.com/powershell/powershell-7-coming-to-windows/",
+      "resume": "La prochaine version de Windows intégrera PowerShell 7, à côté de l'ancien Windows PowerShell 5.1, sans casser les scripts existants. Quelques cas ne fonctionnent pas encore, notamment les scripts lancés avec le compte SYSTEM, comme beaucoup de tâches planifiées. Microsoft conseille de tester ses scripts sous PowerShell 7 avant de basculer.",
+      "retenu": "",
+      "archive": false
+    },
+    {
+      "sujet": "infra",
+      "titre": "L'automatisation IT s'accélère, mais quid de la gouvernance ?",
+      "source": "LeMagIT",
+      "type_source": "presse",
+      "langue": "fr",
+      "date": "2026-12-03",
+      "ajoute_le": "2026-12-08",
+      "lien": "https://www.lemagit.fr/conseil/Lautomatisation-IT-saccelere-mais-quid-de-la-gouvernance",
+      "resume": "Automatiser sans règles, c'est aussi automatiser les erreurs. L'article propose de classer les scripts selon leur risque (collecter des journaux est peu risqué, modifier des droits ou le réseau l'est beaucoup) et de prévoir pour chacun un responsable et un retour en arrière testé. C'est un article de conseil, sans procédure technique précise.",
+      "retenu": "",
+      "archive": false
+    }
+  ]
+}
