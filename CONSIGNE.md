@@ -26,8 +26,8 @@ La tâche **propose**, Florian **décide** : elle ouvre une pull request, elle n
 N'utiliser **que** ces flux. Ne jamais aller chercher d'articles ailleurs.
 
 ```
-cybersecurite  https://www.cert.ssi.gouv.fr/alerte/feed/
-cybersecurite  https://www.cert.ssi.gouv.fr/actualite/feed/
+cybersecurite  https://cert.cyber.gouv.fr/alerte/feed/
+cybersecurite  https://cert.cyber.gouv.fr/actualite/feed/
 cybersecurite  https://www.cybermalveillance.gouv.fr/feed/atom-flux-actualites
 cybersecurite  https://www.lemondeinformatique.fr/flux-rss/thematique/securite/rss.xml
 cybersecurite  https://www.bleepingcomputer.com/feed/
@@ -56,6 +56,8 @@ Si Florian ajoute une ligne `alerte <adresse>` ci-dessous (flux Google Alerts au
 3. Écarter :
    - les articles dont le lien est déjà dans `veille.json` ;
    - les doublons (même information chez deux sources : garder la source officielle ou française) ;
+   - les articles qui traitent du **même événement** qu'un article déjà présent dans `veille.json` (même faille, même
+     annonce), même s'ils viennent d'une autre source et donnent plus de détails ;
    - les articles hors sujet : finance, levées de fonds, Bourse, résultats d'entreprises, nominations, publicités, jeux, grand public ;
    - les tutoriels sans actualité, les simples numéros de version mineure (ex. OpenTofu 1.13.11) sauf si la version apporte un vrai changement ;
    - les pages payantes ou impossibles à lire en entier.
@@ -74,7 +76,8 @@ Si Florian ajoute une ligne `alerte <adresse>` ci-dessous (flux Google Alerts au
    il doit afficher « veille.json est valide ».
 9. Créer une branche `veille/AAAA-MM-JJ`, y enregistrer le fichier, ouvrir une **pull request** vers `main` intitulée
    « Veille du JJ mois AAAA ». Sa description, en français, contient pour chaque sujet et chaque article :
-   - le titre (avec le lien), la source et son type, la date ;
+   - le titre sous forme de lien Markdown simple `[titre](https://...)` (sans accents graves autour de l'adresse),
+     la source et son type, la date ;
    - **« Pistes pour ton commentaire »** : 2 ou 3 puces courtes pour aider Florian à écrire lui-même son champ `retenu`
      (le point clé de l'article pour un administrateur systèmes et réseaux, une question à se poser, un lien avec un autre
      article de la veille). Ce sont des pistes, **pas un texte prêt à copier** : pas de phrase rédigée à la première personne.
