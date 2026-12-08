@@ -166,7 +166,7 @@
       "ajoute_le": "2026-12-08",
       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-la-bretagne-mobilise-ses-experts-cyber-pour-accompagner-1-700-etablissements",
       "resume": "La directive européenne NIS 2 va imposer de nouvelles obligations de cybersécurité à de nombreuses organisations : s'enregistrer auprès de l'ANSSI, gérer les risques et déclarer les incidents graves. Le projet de loi qui la transpose a été adopté en première lecture le 17 novembre 2026. En Bretagne, une tournée de rendez-vous gratuits aide environ 1 700 établissements à s'y préparer.",
-      "retenu": "On entend parler de NIS 2 partout en ce moment, et je commence à comprendre ce que ça change concrètement : beaucoup plus d'organisations vont devoir prendre la sécurité au sérieux. Ça veut sûrement dire plus de besoins en techniciens dans les années qui viennent.",
+      "retenu": "",
       "archive": false
     },
     {
@@ -257,7 +257,7 @@
       "ajoute_le": "2026-12-08",
       "lien": "https://www.silicon.fr/cloud-1370/nutanix-element-230885",
       "resume": "Nutanix, concurrent de VMware, annonce pour début 2027 « Nutanix Element », une offre pour les petites infrastructures (jusqu'à 4 serveurs). Elle s'administre sur place et le premier niveau de support passe par les revendeurs. L'article la compare aux offres d'entrée de gamme de VMware et de Nutanix lui-même.",
-      "retenu": "Je découvre Nutanix avec cet article. Je retiens que depuis le rachat de VMware, les concurrents se battent pour récupérer les petites entreprises : le marché de la virtualisation bouge beaucoup en ce moment.",
+      "retenu": "",
       "archive": false
     },
     {
@@ -283,7 +283,7 @@
       "ajoute_le": "2026-12-08",
       "lien": "https://www.lemagit.fr/conseil/Lautomatisation-IT-saccelere-mais-quid-de-la-gouvernance",
       "resume": "Automatiser sans règles, c'est aussi automatiser les erreurs. L'article propose de classer les scripts selon leur risque (collecter des journaux est peu risqué, modifier des droits ou le réseau l'est beaucoup) et de prévoir pour chacun un responsable et un retour en arrière testé. C'est un article de conseil, sans procédure technique précise.",
-      "retenu": "« Automatiser les erreurs », je n'y avais jamais pensé, mais c'est logique. Classer les scripts selon ce qu'ils peuvent casser et toujours prévoir un retour en arrière, ça me paraît simple et utile, même pour de petits scripts.",
+      "retenu": "",
       "archive": false
     },
     {
@@ -335,7 +335,7 @@
       "ajoute_le": "2026-12-08",
       "lien": "https://next.ink/brief-article/teamviewer-corrige-une-faille-tres-serieuse-et-appelle-a-une-mise-a-jour-immediate/",
       "resume": "TeamViewer a publié le 7 décembre un correctif pour une faille critique (CVE-2026-125690, notée 10/10) qui permet d'exécuter du code à distance sur un appareil vulnérable. L'éditeur ne signale aucune exploitation pour l'instant et recommande de mettre à jour tout de suite, ou d'arrêter le logiciel en attendant, et de prévoir des mises à jour quotidiennes sur les appareils gérés.",
-      "retenu": "TeamViewer est très utilisé pour l'assistance à distance, donc une faille notée 10 sur 10, c'est sérieux. Je retiens que si on ne peut pas mettre à jour tout de suite, on peut au moins arrêter le logiciel en attendant.",
+      "retenu": "",
       "archive": false
     },
     {
@@ -348,7 +348,7 @@
       "ajoute_le": "2026-12-08",
       "lien": "https://www.silicon.fr/data-ia-1372/fuites-de-donnees-des-ia-la-cnil-et-l-anssi-publient-paname-230970",
       "resume": "La CNIL, l'Inria, le PEReN et l'ANSSI publient la première version de PANAME, une bibliothèque libre qui teste si un modèle d'IA a mémorisé des données personnelles pendant son entraînement. Elle découpe l'audit en cinq étapes, jusqu'à un rapport, et peut s'appliquer à des modèles locaux ou accessibles par API. Un résultat négatif n'exclut pas tout risque de fuite.",
-      "retenu": "Je ne savais pas qu'un modèle d'IA pouvait retenir des données personnelles utilisées pour l'entraîner. C'est intéressant de voir la CNIL et l'ANSSI travailler ensemble sur un outil libre pour le vérifier.",
+      "retenu": "",
       "archive": false
     },
     {
@@ -387,7 +387,7 @@
       "ajoute_le": "2026-12-08",
       "lien": "https://virtualizationreview.com/articles/2026/12/07/microsoft-makes-the-case-against-fully-autonomous-ai-agents-in-cloud-operations.aspx",
       "resume": "Un ingénieur de Microsoft recommande de laisser l'IA analyser l'infrastructure et proposer des solutions, mais de confier l'exécution à du code classique qui applique les règles de sécurité et demande l'accord d'un humain pour les changements en production. L'article y voit un compromis entre l'automatisation traditionnelle et les agents entièrement autonomes, avec des exemples sur les machines virtuelles, Kubernetes, le réseau et l'infrastructure as code.",
-      "retenu": "Ça rejoint l'article sur les agents dans le cloud : laisser l'IA proposer, mais garder un humain pour valider les changements importants. Ça me paraît le bon équilibre, surtout en production.",
+      "retenu": "",
       "archive": false
     }
   ]
