@@ -75,28 +75,34 @@ Si Florian ajoute une ligne `alerte <adresse>` ci-dessous (flux Google Alerts au
    Dans les textes, utiliser les guillemets français « » et jamais de guillemets droits. Lancer `python outils/verifier.py` :
    il doit afficher « veille.json est valide ».
 9. Créer une branche `veille/AAAA-MM-JJ`, y enregistrer le fichier, ouvrir une **pull request** vers `main` intitulée
-   « Veille du JJ mois AAAA ». Sa description, en français, contient pour chaque sujet et chaque article :
-   - le titre sous forme de lien Markdown simple `[titre](https://...)` (sans accents graves autour de l'adresse),
-     la source et son type, la date ;
-   - **« Pistes pour ton commentaire »** : 2 ou 3 puces courtes pour aider Florian à écrire lui-même son champ `retenu`
-     (le point clé de l'article pour un administrateur systèmes et réseaux, une question à se poser, un lien avec un autre
-     article de la veille). Ce sont des pistes, **pas un texte prêt à copier** : pas de phrase rédigée à la première personne.
-   Puis : les sujets où il y a eu moins de 3 articles, et ce rappel :
-   « Lis chaque article, réécris les résumés avec tes mots si besoin et écris ce que tu en retiens (champ `retenu`) avant de valider. »
-10. Ne rien faire d'autre (pas de merge, pas de modification d'autres fichiers).
+   « Veille du JJ mois AAAA ». Le dépôt est **public** : sa description, en français, contient **uniquement** :
+   - pour chaque sujet et chaque article : le titre sous forme de lien Markdown simple `[titre](https://...)`
+     (sans accents graves autour de l'adresse), la source et son type, la date ;
+   - les sujets où il y a eu moins de 3 articles, les flux inaccessibles et les articles écartés qui méritent d'être signalés ;
+   - ce rappel : « Lis chaque article, réécris les résumés avec tes mots si besoin et écris ce que tu en retiens
+     (champ `retenu`) avant de valider. »
+   **Jamais de pistes de commentaire, ni d'aide à la rédaction, ni sur GitHub ni dans le dépôt** (description, commentaires,
+   messages de commit, fichiers).
+10. **Pistes pour Florian, hors GitHub.** Les pistes vont **seulement** dans ton dernier message de la session (visible
+    uniquement par Florian sur claude.ai). Pour chaque article : 2 ou 3 puces courtes pour l'aider à écrire lui-même son
+    champ `retenu` (le point clé pour un administrateur systèmes et réseaux, une question à se poser, un lien avec un autre
+    article de la veille). Ce sont des pistes, **pas un texte prêt à copier** : pas de phrase rédigée à la première personne.
+    Envoie aussi une notification courte : « Veille du JJ mois prête : N articles. Pistes dans la session. » avec le lien
+    de la pull request.
+11. Ne rien faire d'autre (pas de merge, pas de modification d'autres fichiers).
 
 ## Une fois par mois (première exécution du mois)
 
-Ouvrir **en plus** une pull request séparée « Bilan et archives de [mois] » qui :
-
-1. **Propose d'archiver** (mettre `"archive": true`, ne jamais supprimer) les articles devenus dépassés : alerte de faille
-   corrigée depuis longtemps, information démentie ou remplacée par un article plus récent, doublon. Pour chacun, expliquer
-   en une phrase pourquoi dans la description. Les articles archivés restent sur le site, dans une partie « Archives ».
-2. Donne, dans la description et pour chaque sujet, un **condensé du mois** : 5 à 8 puces factuelles tirées uniquement des
-   articles de la veille du mois écoulé (faits marquants, ce qui a changé depuis le mois précédent, ce qui reste à suivre).
-   Il sert à Florian pour écrire lui-même son bilan (`sujets[].bilan.texte` et `bilan.date`) : ne jamais remplir ces champs.
-
-Si rien n'est à archiver, mettre seulement à jour `mis_a_jour` pour pouvoir ouvrir quand même la pull request du condensé.
+1. **Archives, sur GitHub.** S'il y a des articles devenus dépassés (alerte de faille corrigée depuis longtemps,
+   information démentie ou remplacée par un article plus récent, doublon), ouvrir **en plus** une pull request séparée
+   « Archives de [mois] » qui met leur `"archive"` à `true` (ne jamais supprimer) et explique en une phrase pourquoi pour
+   chacun. Les articles archivés restent sur le site, dans une partie « Archives ». S'il n'y a rien à archiver, pas de
+   pull request.
+2. **Condensé du mois, hors GitHub.** Dans ton dernier message de la session seulement (comme les pistes), donner pour
+   chaque sujet un **condensé du mois** : 5 à 8 puces factuelles tirées uniquement des articles de la veille du mois
+   écoulé (faits marquants, ce qui a changé depuis le mois précédent, ce qui reste à suivre). Il sert à Florian pour
+   écrire lui-même son bilan (`sujets[].bilan.texte` et `bilan.date`) : ne jamais remplir ces champs, et ne jamais
+   mettre ce condensé sur GitHub.
 
 ## Interdits
 

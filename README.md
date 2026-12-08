@@ -15,6 +15,6 @@ Elle est affichée sur mon portfolio : https://florianjeko.com/veille/
   articles hors sujet, et propose une sélection sous forme de **pull request**.
 - Je lis chaque article, je réécris les résumés si besoin, j'écris ce que j'en retiens, puis je valide (merge).
   Rien n'est publié sans ma relecture.
-- Une fois par mois, la tâche propose d'archiver les articles dépassés (jamais de suppression) et me prépare un condensé
-  pour écrire mon bilan de chaque sujet.
+- Une fois par mois, la tâche propose d'archiver les articles dépassés (jamais de suppression), et j'écris un bilan
+  pour chaque sujet.
 - `outils/verifier.py` vérifie automatiquement le fichier avant chaque validation.
