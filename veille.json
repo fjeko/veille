@@ -37,6 +37,18 @@
           "lien": "https://www.bleepingcomputer.com/",
           "type": "presse",
           "description": "Site américain spécialisé en sécurité, souvent le premier à détailler une nouvelle attaque (en anglais)."
+        },
+        {
+          "nom": "IT-Connect",
+          "lien": "https://www.it-connect.fr/",
+          "type": "presse",
+          "description": "Site français d'actualités et de tutoriels pour les administrateurs : Windows Server, Linux, sécurité, virtualisation."
+        },
+        {
+          "nom": "CISA, failles exploitées",
+          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "type": "officielle",
+          "description": "Agence américaine de cybersécurité : alertes sur les failles activement exploitées, à corriger en priorité (en anglais)."
         }
       ],
       "bilan": {
@@ -73,6 +85,30 @@
           "lien": "https://next.ink/",
           "type": "presse",
           "description": "Média indépendant français sur le numérique, avec un regard critique sur l'IA."
+        },
+        {
+          "nom": "CNIL",
+          "lien": "https://www.cnil.fr/fr/intelligence-artificielle",
+          "type": "officielle",
+          "description": "Autorité française de protection des données : positions et recommandations sur l'IA et le RGPD."
+        },
+        {
+          "nom": "IT-Connect",
+          "lien": "https://www.it-connect.fr/",
+          "type": "presse",
+          "description": "Site français d'actualités et de tutoriels pour les administrateurs : Windows Server, Linux, sécurité, virtualisation."
+        },
+        {
+          "nom": "The Register, rubrique IA",
+          "lien": "https://www.theregister.com/software/ai_ml/",
+          "type": "presse",
+          "description": "Presse informatique britannique au ton critique : l'IA vue par les professionnels (en anglais)."
+        },
+        {
+          "nom": "MIT Technology Review, rubrique IA",
+          "lien": "https://www.technologyreview.com/topic/artificial-intelligence/",
+          "type": "presse",
+          "description": "Revue du MIT : analyses de fond sur les avancées et les limites de l'IA (en anglais)."
         }
       ],
       "bilan": {
@@ -121,6 +157,18 @@
           "lien": "https://virtualizationreview.com/",
           "type": "presse",
           "description": "Site américain spécialisé dans la virtualisation, en anglais."
+        },
+        {
+          "nom": "IT-Connect",
+          "lien": "https://www.it-connect.fr/",
+          "type": "presse",
+          "description": "Site français d'actualités et de tutoriels pour les administrateurs : Windows Server, Linux, sécurité, virtualisation."
+        },
+        {
+          "nom": "The Register, rubrique infrastructures",
+          "lien": "https://www.theregister.com/on_prem/",
+          "type": "presse",
+          "description": "Presse informatique britannique : serveurs, virtualisation et centres de données vus par les professionnels (en anglais)."
         }
       ],
       "bilan": {

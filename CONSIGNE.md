@@ -31,16 +31,22 @@ cybersecurite  https://cert.cyber.gouv.fr/actualite/feed/
 cybersecurite  https://www.cybermalveillance.gouv.fr/feed/atom-flux-actualites
 cybersecurite  https://www.lemondeinformatique.fr/flux-rss/thematique/securite/rss.xml
 cybersecurite  https://www.bleepingcomputer.com/feed/
+cybersecurite  https://www.cisa.gov/cybersecurity-advisories/alerts.xml
 ia             https://www.lemondeinformatique.fr/flux-rss/thematique/intelligence-artificielle/rss.xml
 ia             https://next.ink/feed/
+ia             https://www.cnil.fr/fr/rss.xml
+ia             https://www.theregister.com/software/ai_ml/headlines.atom
+ia             https://www.technologyreview.com/topic/artificial-intelligence/feed
 tous           https://www.lemagit.fr/rss/ContentSyndication.xml
 tous           https://www.silicon.fr/feed
+tous           https://www.it-connect.fr/feed/
 infra          https://forum.proxmox.com/forums/announcements.7/index.rss
 infra          https://devblogs.microsoft.com/powershell/feed/
 infra          https://www.redhat.com/en/rss/blog/channel/red-hat-ansible-automation
 infra          https://github.com/opentofu/opentofu/releases.atom
 infra          https://www.lemondeinformatique.fr/flux-rss/thematique/virtualisation/rss.xml
 infra          https://virtualizationreview.com/rss-feeds/news.aspx
+infra          https://www.theregister.com/on_prem/headlines.atom
 ```
 
 Si Florian ajoute une ligne `alerte <adresse>` ci-dessous (flux Google Alerts au format RSS), la traiter comme les autres.
