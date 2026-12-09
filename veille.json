@@ -166,7 +166,7 @@
       "ajoute_le": "2026-12-08",
       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-la-bretagne-mobilise-ses-experts-cyber-pour-accompagner-1-700-etablissements",
       "resume": "La directive européenne NIS 2 va imposer de nouvelles obligations de cybersécurité à de nombreuses organisations : s'enregistrer auprès de l'ANSSI, gérer les risques et déclarer les incidents graves. Le projet de loi qui la transpose a été adopté en première lecture le 17 novembre 2026. En Bretagne, une tournée de rendez-vous gratuits aide environ 1 700 établissements à s'y préparer.",
-      "retenu": "",
+      "retenu": "Nous vivons une période extrêmement intéressante et dangereuse en termes de cybersécurité. Il est essentiel de se blinder contre de potentielles attaques, car leur réalisation est de plus en plus facilitée par l'IA, ce qui en augmente leur virulence et leur fréquence.",
       "archive": false
     },
     {
@@ -205,7 +205,7 @@
       "ajoute_le": "2026-12-08",
       "lien": "https://www.silicon.fr/emploi-formation-1373/ia-workday-lance-un-collectif-pour-repenser-les-postes-230908",
       "resume": "Workday estime que 50 à 60 % des tâches qui servent à former les débutants pourraient être automatisées par l'IA. Avec France Travail, des écoles et des entreprises, il lance un collectif pour repenser les premiers emplois, le recrutement et le tutorat. Les premières recommandations sont prévues pour juin 2027.",
-      "retenu": "",
+      "retenu": "C'est une bonne chose, je connais peu de gens suffisamment renseignés sur l'IA et travaillant sur PC qui ne craignent pas pour leur emploi. Il faut apprendre à travailler intelligemment en collaboration avec les outils d'IA le plus tôt possible pour ne pas se retrouver largué !",
       "archive": false
     },
     {
@@ -244,7 +244,7 @@
       "ajoute_le": "2026-12-08",
       "lien": "https://forum.proxmox.com/threads/proxmox-virtual-environment-9-3-released.187799/",
       "resume": "Proxmox VE, l'alternative libre à VMware, sort en version 9.3, basée sur Debian 13. Elle simplifie surtout le stockage partagé entre plusieurs serveurs et la gestion du réseau depuis l'interface web. L'annonce rappelle que la version 8 n'a plus de correctifs de sécurité depuis août 2026 : les serveurs encore en version 8 doivent être mis à jour.",
-      "retenu": "",
+      "retenu": "Actuellement à la recherche d'un Mini-PC pour commencer à bricoler un homelab, j'ai hâte d'essayer Proxmox ! Depuis le temps que je lis à ce sujet, ça fera une bonne école à la maison.",
       "archive": false
     },
     {
