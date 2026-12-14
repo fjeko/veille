@@ -474,7 +474,7 @@
       "ajoute_le": "2026-12-14",
       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-et-dora-un-accord-parlementaire-debloque-la-transposition-francaise",
       "resume": "Députés et sénateurs se sont mis d'accord le 10 décembre 2026 sur le projet de loi qui transpose NIS 2, DORA et REC, mais le texte doit encore être voté par l'Assemblée et le Sénat. Plus de 15 000 organisations pourraient être concernées, avec des obligations comme l'enregistrement auprès de l'ANSSI et la déclaration des incidents importants. L'article conseille aux entreprises d'anticiper dès maintenant.",
-      "retenu": "",
+      "retenu": "On en parlait la semaine dernière et maintenant c'est en bonne voie, il ne reste que deux votes à passer avant l'adoption. Ça va sans aucun doute donner plus de travail aux administrateurs systèmes et réseaux ! C'est une bonne chose.",
       "archive": false
     },
     {
@@ -539,7 +539,7 @@
       "ajoute_le": "2026-12-14",
       "lien": "https://www.redhat.com/en/blog/automate-pqc-discovery-remediation-ansible",
       "resume": "Red Hat montre comment une collection Ansible peut inventorier, en lecture seule, la cryptographie ancienne présente sur des serveurs RHEL 8, 9 et 10 : certificats, SSH, services TLS et politiques de chiffrement. Des playbooks ciblés peuvent ensuite activer un échange de clés hybride post-quantique dans SSH et nginx. Article d'éditeur qui présente ses outils.",
-      "retenu": "Depuis le temps que l'on nous parle de quantique, nous y voilà, on s'y prépare ! Depuis quelques semaines, la sonnette d'alarme est tirée dans les médias tech nos algorithmes actuels regardent le quantique arriver avec la boule au ventre.",
+      "retenu": "Depuis le temps que l'on nous parle de quantique, nous y voilà, on s'y prépare ! Depuis quelques semaines, la sonnette d'alarme est tirée dans les médias tech : nos algorithmes actuels regardent le quantique arriver avec la boule au ventre.",
       "archive": false
     }
   ]
