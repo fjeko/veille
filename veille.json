@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "mis_a_jour": "2026-12-08",
+  "mis_a_jour": "2026-12-14",
   "sujets": [
     {
       "id": "cybersecurite",
@@ -436,6 +436,110 @@
       "lien": "https://virtualizationreview.com/articles/2026/12/07/microsoft-makes-the-case-against-fully-autonomous-ai-agents-in-cloud-operations.aspx",
       "resume": "Un ingénieur de Microsoft recommande de laisser l'IA analyser l'infrastructure et proposer des solutions, mais de confier l'exécution à du code classique qui applique les règles de sécurité et demande l'accord d'un humain pour les changements en production. L'article y voit un compromis entre l'automatisation traditionnelle et les agents entièrement autonomes, avec des exemples sur les machines virtuelles, Kubernetes, le réseau et l'infrastructure as code.",
       "retenu": "",
+      "archive": false
+    },
+    {
+      "sujet": "cybersecurite",
+      "titre": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS",
+      "source": "CERT-FR",
+      "type_source": "officielle",
+      "langue": "fr",
+      "date": "2026-12-09",
+      "ajoute_le": "2026-12-14",
+      "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
+      "resume": "Le CERT-FR alerte sur deux failles de Microsoft .NET et du serveur web IIS, dont une (surnommée NemesIIS) permet à un attaquant non authentifié d'exécuter du code à distance. Les deux sont activement exploitées. Après la mise à jour, il faut vérifier si les clés machines ASP.NET ont pu être volées et, au moindre doute, les renouveler et redémarrer le serveur.",
+      "retenu": "",
+      "archive": false
+    },
+    {
+      "sujet": "cybersecurite",
+      "titre": "Vulnérabilité dans Cisco Secure Email Gateway",
+      "source": "CERT-FR",
+      "type_source": "officielle",
+      "langue": "fr",
+      "date": "2026-12-10",
+      "ajoute_le": "2026-12-14",
+      "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
+      "resume": "Une faille du moteur anti-pourriels de Cisco Secure Email Gateway permet à un attaquant non authentifié d'exécuter du code à distance avec les droits root. Cisco indique qu'elle est activement exploitée. Le CERT-FR renvoie vers les correctifs de l'éditeur et explique comment chercher des traces de compromission dans les journaux.",
+      "retenu": "",
+      "archive": false
+    },
+    {
+      "sujet": "cybersecurite",
+      "titre": "NIS 2 et DORA : un accord parlementaire débloque la transposition française",
+      "source": "Le Monde Informatique",
+      "type_source": "presse",
+      "langue": "fr",
+      "date": "2026-12-11",
+      "ajoute_le": "2026-12-14",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-et-dora-un-accord-parlementaire-debloque-la-transposition-francaise",
+      "resume": "Députés et sénateurs se sont mis d'accord le 10 décembre 2026 sur le projet de loi qui transpose NIS 2, DORA et REC, mais le texte doit encore être voté par l'Assemblée et le Sénat. Plus de 15 000 organisations pourraient être concernées, avec des obligations comme l'enregistrement auprès de l'ANSSI et la déclaration des incidents importants. L'article conseille aux entreprises d'anticiper dès maintenant.",
+      "retenu": "On en parlait la semaine dernière et maintenant c'est en bonne voie, il ne reste que deux votes à passer avant l'adoption. Ça va sans aucun doute donner plus de travail aux administrateurs systèmes et réseaux ! C'est une bonne chose.",
+      "archive": false
+    },
+    {
+      "sujet": "ia",
+      "titre": "Shadow IA : un utilisateur sur deux opère encore hors cadre",
+      "source": "Silicon.fr",
+      "type_source": "presse",
+      "langue": "fr",
+      "date": "2026-12-10",
+      "ajoute_le": "2026-12-14",
+      "lien": "https://www.silicon.fr/workspace-1376/shadow-ia-un-utilisateur-sur-deux-hors-cadre-selon-ipsos-bva-231033",
+      "resume": "Selon un baromètre d'Ipsos bva auprès de 1 000 salariés en France, 49 % des utilisateurs d'IA au travail emploient des outils qu'ils ont choisis eux-mêmes, et 88 % quand l'entreprise n'a pas de stratégie d'IA. Deux utilisateurs sur trois n'ont pas été formés par leur employeur ces six derniers mois. Près de la moitié ont déjà renoncé à l'IA par crainte pour la confidentialité, la sécurité ou la conformité.",
+      "retenu": "Il est urgent d'encadrer et de réglementer fermement l'utilisation de l'IA au travail. On apprend que près de la moitié (49 % !) des employés utilisent des outils d'IA externes à ceux fournis par l'employeur, et même 88 % dans les entreprises sans stratégie d'IA. C'est un sérieux risque pour les données de l'entreprise, d'autant plus que deux utilisateurs sur trois n'ont pas été formés par leur employeur au cours des six derniers mois.",
+      "archive": false
+    },
+    {
+      "sujet": "ia",
+      "titre": "IA au travail : la BCE souligne les limites des gains de productivité",
+      "source": "Le Monde Informatique",
+      "type_source": "presse",
+      "langue": "fr",
+      "date": "2026-12-09",
+      "ajoute_le": "2026-12-14",
+      "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-la-bce-souligne-les-limites-des-gains-de-productivite",
+      "resume": "Une étude de la Banque centrale européenne, fondée sur des déclarations de travailleurs de la zone euro, montre que 56 % des utilisateurs de l'IA disent faire davantage de travail. Près de la moitié n'en constatent aucun gain, notamment à cause du temps passé à vérifier les résultats. La plupart des personnes interrogées n'attendent pas d'effet sur les salaires, et un tiers environ s'attend à un effet négatif.",
+      "retenu": "",
+      "archive": false
+    },
+    {
+      "sujet": "ia",
+      "titre": "L'IA générative en entreprise : une utilisation pour des tâches superficielles",
+      "source": "Next",
+      "type_source": "presse",
+      "langue": "fr",
+      "date": "2026-12-11",
+      "ajoute_le": "2026-12-14",
+      "lien": "https://next.ink/273767/lia-generative-en-entreprise-une-utilisation-pour-des-taches-superficielles/",
+      "resume": "Une étude de l'OCDE menée avec Google et Ipsos auprès de 70 000 personnes dans 62 pays montre que seuls 6 % des personnes interrogées utilisent l'IA générative chaque jour dans leur travail. Elle sert surtout pour des tâches secondaires : 20 % des salariés l'emploient pour la partie la plus importante de leur travail. L'usage est plus fréquent chez les cadres et dans les pays les plus développés.",
+      "retenu": "",
+      "archive": false
+    },
+    {
+      "sujet": "infra",
+      "titre": "Multi-tier remediation orchestration for moving trusted fixes to production",
+      "source": "Red Hat (blog Ansible)",
+      "type_source": "editeur",
+      "langue": "en",
+      "date": "2026-12-11",
+      "ajoute_le": "2026-12-14",
+      "lien": "https://www.redhat.com/en/blog/multi-tier-remediation-orchestration-moving-trusted-fixes-production",
+      "resume": "Red Hat explique comment Ansible Automation Platform peut faire passer un correctif de sécurité jusqu'à la production en quatre étapes, avec tests automatiques, approbations, vérification de l'état du service et retour arrière automatique en cas d'échec. Chaque exécution garde les preuves utiles pour un audit. Article d'éditeur qui promeut son produit et celui d'un partenaire.",
+      "retenu": "",
+      "archive": false
+    },
+    {
+      "sujet": "infra",
+      "titre": "Automating post-quantum cryptography discovery with scoped remediation",
+      "source": "Red Hat (blog Ansible)",
+      "type_source": "editeur",
+      "langue": "en",
+      "date": "2026-12-09",
+      "ajoute_le": "2026-12-14",
+      "lien": "https://www.redhat.com/en/blog/automate-pqc-discovery-remediation-ansible",
+      "resume": "Red Hat montre comment une collection Ansible peut inventorier, en lecture seule, la cryptographie ancienne présente sur des serveurs RHEL 8, 9 et 10 : certificats, SSH, services TLS et politiques de chiffrement. Des playbooks ciblés peuvent ensuite activer un échange de clés hybride post-quantique dans SSH et nginx. Article d'éditeur qui présente ses outils.",
+      "retenu": "Depuis le temps que l'on nous parle de quantique, nous y voilà, on s'y prépare ! Depuis quelques semaines, la sonnette d'alarme est tirée dans les médias tech : nos algorithmes actuels regardent le quantique arriver avec la boule au ventre.",
       "archive": false
     }
   ]
