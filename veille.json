@@ -466,19 +466,6 @@
     },
     {
       "sujet": "cybersecurite",
-      "titre": "HashiCorp suspend Terraform SaaS : une dépendance remise en lumière par une cyberattaque",
-      "source": "Silicon.fr",
-      "type_source": "presse",
-      "langue": "fr",
-      "date": "2026-12-10",
-      "ajoute_le": "2026-12-14",
-      "lien": "https://www.silicon.fr/cybersecurite-1371/hashicorp-terraform-cyberattaque-231028",
-      "resume": "HashiCorp a suspendu son service HCP Terraform après un accès non autorisé, alors que deux comptes automatisés avaient été détournés pour tenter de voler des secrets sur plusieurs produits. L'article rappelle les risques de dépendre d'un service en ligne pour gérer son infrastructure. L'éditeur conseille de verrouiller les dépendances Terraform, de renouveler les secrets et d'éviter les mises à jour automatiques.",
-      "retenu": "",
-      "archive": false
-    },
-    {
-      "sujet": "cybersecurite",
       "titre": "NIS 2 et DORA : un accord parlementaire débloque la transposition française",
       "source": "Le Monde Informatique",
       "type_source": "presse",
@@ -500,7 +487,7 @@
       "ajoute_le": "2026-12-14",
       "lien": "https://www.silicon.fr/workspace-1376/shadow-ia-un-utilisateur-sur-deux-hors-cadre-selon-ipsos-bva-231033",
       "resume": "Selon un baromètre d'Ipsos bva auprès de 1 000 salariés en France, 49 % des utilisateurs d'IA au travail emploient des outils qu'ils ont choisis eux-mêmes, et 88 % quand l'entreprise n'a pas de stratégie d'IA. Deux utilisateurs sur trois n'ont pas été formés par leur employeur ces six derniers mois. Près de la moitié ont déjà renoncé à l'IA par crainte pour la confidentialité, la sécurité ou la conformité.",
-      "retenu": "",
+      "retenu": "Il est urgent d'encadrer et de réglementer fermement l'utilisation de l'IA au travail. On apprend que près de la moitié (49% !) des employés utilisent des outils IA externes à ceux fournis par l'employeur (dans les entreprises ayant une stratégie IA). C'est un sérieux risque pour les données de l'entreprise, d'autant plus que seulement 33% des employés ont suivi une formation d'intelligence artificielle au cours des 6 derniers mois.",
       "archive": false
     },
     {
@@ -530,19 +517,6 @@
       "archive": false
     },
     {
-      "sujet": "ia",
-      "titre": "Introducing AI skills for Red Hat Ansible Automation Platform",
-      "source": "Red Hat (blog Ansible)",
-      "type_source": "editeur",
-      "langue": "en",
-      "date": "2026-12-10",
-      "ajoute_le": "2026-12-14",
-      "lien": "https://www.redhat.com/en/blog/introducing-ai-skills-red-hat-ansible-automation-platform",
-      "resume": "Red Hat présente des « skills » : des guides que des assistants IA (Claude Code, Cursor, ChatGPT) suivent via le serveur MCP d'Ansible Automation Platform, avec les droits de l'utilisateur. Les premiers servent à des analyses en lecture seule : état de santé de la plateforme, topologie, préparation d'une mise à jour. Article d'éditeur qui présente son propre produit.",
-      "retenu": "",
-      "archive": false
-    },
-    {
       "sujet": "infra",
       "titre": "Multi-tier remediation orchestration for moving trusted fixes to production",
       "source": "Red Hat (blog Ansible)",
@@ -565,7 +539,7 @@
       "ajoute_le": "2026-12-14",
       "lien": "https://www.redhat.com/en/blog/automate-pqc-discovery-remediation-ansible",
       "resume": "Red Hat montre comment une collection Ansible peut inventorier, en lecture seule, la cryptographie ancienne présente sur des serveurs RHEL 8, 9 et 10 : certificats, SSH, services TLS et politiques de chiffrement. Des playbooks ciblés peuvent ensuite activer un échange de clés hybride post-quantique dans SSH et nginx. Article d'éditeur qui présente ses outils.",
-      "retenu": "",
+      "retenu": "Depuis le temps que l'on nous parle de quantique, nous y voilà, on s'y prépare ! Depuis quelques semaines, la sonnette d'alarme est tirée dans les médias tech nos algorithmes actuels regardent le quantique arriver avec la boule au ventre.",
       "archive": false
     }
   ]
