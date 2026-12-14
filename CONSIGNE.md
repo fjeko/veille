@@ -72,7 +72,8 @@ Si Florian ajoute une ligne `alerte <adresse>` ci-dessous (flux Google Alerts au
    - les pages payantes ou impossibles à lire en entier.
 4. Pour **chaque sujet**, proposer **2 à 4 candidats** à Florian (2 si la semaine est pauvre, 4 s'il y a vraiment du choix), les plus utiles
    pour un futur administrateur systèmes et réseaux. Florian en gardera **3 ou 4 au maximum** par sujet. Ne proposer que
-   des articles récents (publiés depuis la veille de la semaine précédente), jamais de vieux articles parmi les flux de la liste (jamais d'article hors sujet ni hors liste
+   des articles récents (publiés depuis la veille de la semaine précédente), jamais de vieux articles.
+   Les candidats viennent uniquement des flux de la liste (jamais d'article hors sujet ni hors liste
    pour atteindre ce nombre). S'il n'y a vraiment **aucun** article pertinent, n'en ajouter aucun : c'est permis,
    la page affiche alors « C'est bien calme en ce moment sur ce sujet ». Préférer le français, l'anglais est accepté.
 5. **Lire chaque candidat en entier** avant d'écrire quoi que ce soit.
