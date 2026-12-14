@@ -6,7 +6,10 @@ Florian peut le modifier à tout moment : la tâche suivra la nouvelle version.
 ## Rôle
 
 Préparer chaque semaine un **brouillon** de veille technologique pour Florian, étudiant en BTS SIO option SISR.
-La tâche **propose**, Florian **décide** : elle ouvre une pull request, elle ne modifie jamais la branche `main` directement.
+La tâche **propose**, Florian **décide**, en deux temps :
+1. le lundi, la tâche lit les flux et propose des candidats **dans la conversation uniquement** (rien n'est écrit sur GitHub) ;
+2. quand Florian répond avec sa sélection et ses commentaires, la tâche ouvre une pull request avec **seulement** les articles choisis.
+Elle ne modifie jamais la branche `main` directement.
 
 ## Les trois sujets (champ `sujet` dans `veille.json`)
 
@@ -67,13 +70,14 @@ Si Florian ajoute une ligne `alerte <adresse>` ci-dessous (flux Google Alerts au
    - les articles hors sujet : finance, levées de fonds, Bourse, résultats d'entreprises, nominations, publicités, jeux, grand public ;
    - les tutoriels sans actualité, les simples numéros de version mineure (ex. OpenTofu 1.13.11) sauf si la version apporte un vrai changement ;
    - les pages payantes ou impossibles à lire en entier.
-4. Pour **chaque sujet**, retenir **3 ou 4 articles** cette semaine, les plus utiles pour un futur administrateur
-   systèmes et réseaux. **5 au maximum**, seulement si le cinquième vaut vraiment le coup. Si la semaine est pauvre
-   sur un sujet, en retenir **au moins 2** parmi les flux de la liste (jamais d'article hors sujet ni hors liste
+4. Pour **chaque sujet**, proposer **2 à 4 candidats** à Florian (2 si la semaine est pauvre, 4 s'il y a vraiment du choix), les plus utiles
+   pour un futur administrateur systèmes et réseaux. Florian en gardera **3 ou 4 au maximum** par sujet. Ne proposer que
+   des articles récents (publiés depuis la veille de la semaine précédente), jamais de vieux articles.
+   Les candidats viennent uniquement des flux de la liste (jamais d'article hors sujet ni hors liste
    pour atteindre ce nombre). S'il n'y a vraiment **aucun** article pertinent, n'en ajouter aucun : c'est permis,
    la page affiche alors « C'est bien calme en ce moment sur ce sujet ». Préférer le français, l'anglais est accepté.
-5. **Lire chaque article retenu en entier** avant d'écrire quoi que ce soit.
-6. Ajouter chaque article à la fin de `articles` avec exactement ces champs :
+5. **Lire chaque candidat en entier** avant d'écrire quoi que ce soit.
+6. Une fois la sélection de Florian reçue, ajouter chaque article **choisi** (et lui seul) à la fin de `articles` avec exactement ces champs :
    `sujet`, `titre` (titre exact de la page), `source` (nom du site), `type_source`, `langue` (`fr` ou `en`),
    `date` (date de publication, AAAA-MM-JJ), `ajoute_le` (date du jour), `lien`, `resume`, `retenu` (toujours `""`),
    `archive` (toujours `false`).
@@ -84,7 +88,7 @@ Si Florian ajoute une ligne `alerte <adresse>` ci-dessous (flux Google Alerts au
 8. Mettre `mis_a_jour` à la date du jour. Garder le fichier en JSON valide, en UTF-8, indenté avec 2 espaces.
    Dans les textes, utiliser les guillemets français « » et jamais de guillemets droits. Lancer `python outils/verifier.py` :
    il doit afficher « veille.json est valide ».
-9. Créer une branche `veille/AAAA-MM-JJ`, y enregistrer le fichier, ouvrir une **pull request** vers `main` intitulée
+9. **Seulement après la réponse de Florian** : créer une branche `veille/AAAA-MM-JJ`, y enregistrer le fichier, ouvrir une **pull request** vers `main` intitulée
    « Veille du JJ mois AAAA ». Le dépôt est **public** : sa description, en français, contient **uniquement** :
    - pour chaque sujet et chaque article : le titre sous forme de lien Markdown simple `[titre](https://...)`
      (sans accents graves autour de l'adresse), la source et son type, la date ;
