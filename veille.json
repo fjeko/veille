@@ -150,7 +150,7 @@
           "nom": "Le Monde Informatique, Silicon.fr et LeMagIT",
           "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/",
           "type": "presse",
-          "description": "Actualité française de la virtualisation et du cloud."
+          "description": "Presse informatique française. Pour ce thème, seuls les articles techniques sont retenus (pas l'actualité économique)."
         },
         {
           "nom": "Virtualization Review",
@@ -169,6 +169,36 @@
           "lien": "https://www.theregister.com/on_prem/",
           "type": "presse",
           "description": "Presse informatique britannique : serveurs, virtualisation et centres de données vus par les professionnels (en anglais)."
+        },
+        {
+          "nom": "Virtualization Howto",
+          "lien": "https://www.virtualizationhowto.com/",
+          "type": "presse",
+          "description": "Site spécialisé tenu par un administrateur, en anglais : nouveautés de Proxmox, VMware, Docker et Kubernetes testées en pratique."
+        },
+        {
+          "nom": "Blog VMware (Broadcom)",
+          "lien": "https://blogs.vmware.com/",
+          "type": "editeur",
+          "description": "Blog technique de l'éditeur de vSphere, en anglais : nouvelles fonctions et fonctionnement de ses produits, présentés par l'éditeur lui-même."
+        },
+        {
+          "nom": "Blog XCP-ng (Vates)",
+          "lien": "https://xcp-ng.org/blog/",
+          "type": "editeur",
+          "description": "Blog de l'éditeur français de XCP-ng, hyperviseur libre concurrent de VMware et Proxmox (en anglais)."
+        },
+        {
+          "nom": "Blog Docker",
+          "lien": "https://www.docker.com/blog/",
+          "type": "editeur",
+          "description": "Annonces et guides de l'éditeur de Docker, en anglais : nouveautés des conteneurs."
+        },
+        {
+          "nom": "The Bullhorn (communauté Ansible)",
+          "lien": "https://forum.ansible.com/c/news/bullhorn/17",
+          "type": "editeur",
+          "description": "Lettre d'information de la communauté Ansible, en anglais : nouvelles versions et changements des modules."
         }
       ],
       "bilan": {

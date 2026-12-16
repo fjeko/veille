@@ -17,7 +17,17 @@ Elle ne modifie jamais la branche `main` directement.
 |---|---|---|
 | `cybersecurite` | Cybersécurité | Failles importantes (surtout Microsoft, Linux, équipements réseau), attaques qui touchent des organisations françaises ou européennes, nouvelles règles (NIS 2, RGPD…), conseils officiels (ANSSI, CERT-FR, Cybermalveillance). |
 | `ia` | Intelligence artificielle | Ce que l'IA change pour les métiers de l'informatique et l'administration : outils, agents, emploi des débutants, risques, règles d'usage, études sérieuses. |
-| `infra` | Automatisation et virtualisation | Proxmox, VMware/Broadcom, Hyper-V, Nutanix, migrations entre plateformes ; PowerShell, Ansible, Terraform/OpenTofu, scripts et bonnes pratiques d'automatisation. |
+| `infra` | Automatisation et virtualisation | **Uniquement de la technique** (voir la règle ci-dessous) : Proxmox VE, VMware vSphere, Hyper-V, Nutanix, XCP-ng, conteneurs (Docker, LXC) ; PowerShell, Ansible, Terraform/OpenTofu, scripts. |
+
+**Règle spéciale pour `infra` : veille technologique, pas informationnelle** (demande du correcteur du BTS).
+Un article `infra` doit parler de **la technologie elle-même** : nouvelle version et ce qu'elle change, nouvelle
+fonction, fonctionnement technique, méthode de migration, comparatif technique entre outils, bonne pratique,
+retour d'expérience technique, guide pratique récent. On doit pouvoir répondre à « qu'est-ce que ça change pour
+l'administrateur qui utilise cet outil ? ».
+Sont **interdits** dans `infra` (même s'ils parlent de virtualisation ou d'automatisation) : rachats, prix et
+licences, contrats, investissements, chiffres d'affaires, construction de centres de données, stratégie
+d'entreprise, emploi, politique, lois, sondages et tendances du marché, salons et événements.
+En cas de doute, ne pas retenir l'article.
 
 **Règle pour les sujets qui se recoupent :**
 - une faille ou une attaque, même sur VMware ou via l'IA, va dans `cybersecurite` ;
@@ -47,9 +57,13 @@ infra          https://forum.proxmox.com/forums/announcements.7/index.rss
 infra          https://devblogs.microsoft.com/powershell/feed/
 infra          https://www.redhat.com/en/rss/blog/channel/red-hat-ansible-automation
 infra          https://github.com/opentofu/opentofu/releases.atom
-infra          https://www.lemondeinformatique.fr/flux-rss/thematique/virtualisation/rss.xml
 infra          https://virtualizationreview.com/rss-feeds/news.aspx
 infra          https://www.theregister.com/on_prem/headlines.atom
+infra          https://www.virtualizationhowto.com/feed/
+infra          https://blogs.vmware.com/feed/
+infra          https://xcp-ng.org/blog/rss/
+infra          https://www.docker.com/blog/feed/
+infra          https://forum.ansible.com/c/news/bullhorn/17.rss
 ```
 
 Si Florian ajoute une ligne `alerte <adresse>` ci-dessous (flux Google Alerts au format RSS), la traiter comme les autres.
@@ -68,7 +82,7 @@ Si Florian ajoute une ligne `alerte <adresse>` ci-dessous (flux Google Alerts au
    - les articles qui traitent du **même événement** qu'un article déjà présent dans `veille.json` (même faille, même
      annonce), même s'ils viennent d'une autre source et donnent plus de détails ;
    - les articles hors sujet : finance, levées de fonds, Bourse, résultats d'entreprises, nominations, publicités, jeux, grand public ;
-   - les tutoriels sans actualité, les simples numéros de version mineure (ex. OpenTofu 1.13.11) sauf si la version apporte un vrai changement ;
+   - les tutoriels sans actualité (sauf pour `infra` : un guide pratique publié dans la semaine est accepté), les simples numéros de version mineure (ex. OpenTofu 1.13.11) sauf si la version apporte un vrai changement ;
    - les pages payantes ou impossibles à lire en entier.
 4. Pour **chaque sujet**, proposer **2 à 4 candidats** à Florian (2 si la semaine est pauvre, 4 s'il y a vraiment du choix), les plus utiles
    pour un futur administrateur systèmes et réseaux. Florian en gardera **3 ou 4 au maximum** par sujet. Ne proposer que
