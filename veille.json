@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "mis_a_jour": "2026-12-14",
+  "mis_a_jour": "2026-12-21",
   "sujets": [
     {
       "id": "cybersecurite",
@@ -570,6 +570,110 @@
       "lien": "https://www.redhat.com/en/blog/automate-pqc-discovery-remediation-ansible",
       "resume": "Red Hat montre comment une collection Ansible peut inventorier, en lecture seule, la cryptographie ancienne présente sur des serveurs RHEL 8, 9 et 10 : certificats, SSH, services TLS et politiques de chiffrement. Des playbooks ciblés peuvent ensuite activer un échange de clés hybride post-quantique dans SSH et nginx. Article d'éditeur qui présente ses outils.",
       "retenu": "Depuis le temps que l'on nous parle de quantique, nous y voilà, on s'y prépare ! Depuis quelques semaines, la sonnette d'alarme est tirée dans les médias tech : nos algorithmes actuels regardent le quantique arriver avec la boule au ventre.",
+      "archive": false
+    },
+    {
+      "sujet": "cybersecurite",
+      "titre": "Vulnérabilité dans Cisco ASA et FTD",
+      "source": "CERT-FR",
+      "type_source": "officielle",
+      "langue": "fr",
+      "date": "2026-12-17",
+      "ajoute_le": "2026-12-21",
+      "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
+      "resume": "Le CERT-FR alerte sur la faille CVE-2026-131524 dans le VPN des pare-feu Cisco ASA et FTD : un attaquant sans identifiant peut provoquer une panne ou exécuter du code avec les droits root, ce qui peut compromettre complètement l'équipement. Cisco a connaissance d'une exploitation active depuis novembre 2026. Seule la mise à jour protège, et les versions corrigées existent depuis septembre 2026.",
+      "retenu": "",
+      "archive": false
+    },
+    {
+      "sujet": "cybersecurite",
+      "titre": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000",
+      "source": "CERT-FR",
+      "type_source": "officielle",
+      "langue": "fr",
+      "date": "2026-12-18",
+      "ajoute_le": "2026-12-21",
+      "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
+      "resume": "Le CERT-FR signale une faille (CVE-2026-152654) qui permet à un attaquant distant sans identifiant de contourner l'authentification de la console de gestion des appareils SonicWall SMA 1000. Il peut alors lire la configuration et, si SSH est accessible, prendre le contrôle du système. SonicWall a connaissance de tentatives d'exploitation, et le CERT-FR rappelle que l'interface de gestion ne doit jamais être joignable depuis Internet.",
+      "retenu": "L'alerte rappelle de vérifier les traces d'une éventuelle compromission, il ne faut donc pas juste se contenter d'installer le correctif. Le patch empêche une nouvelle attaque mais ne supprime pas pour autant ce qu'un pirate a déjà pu laisser sur l'appareil. La bonne pratique est de toujours contrôler les journaux et la configuration après une mise à jour, même si on pense être au point.",
+      "archive": false
+    },
+    {
+      "sujet": "cybersecurite",
+      "titre": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "source": "BleepingComputer",
+      "type_source": "presse",
+      "langue": "en",
+      "date": "2026-12-20",
+      "ajoute_le": "2026-12-21",
+      "lien": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "resume": "Une faille critique (9,6 sur 10) de Keycloak, un outil open source d'authentification unique, permet de se connecter à la place d'un autre utilisateur, y compris un administrateur, sans mot de passe ni double authentification. Un code d'exploitation est public et le correctif est sorti le 15 décembre. L'exploitation réelle n'est signalée que par un message sans preuve sur Hacker News.",
+      "retenu": "",
+      "archive": false
+    },
+    {
+      "sujet": "cybersecurite",
+      "titre": "Passer root en un clin d’œil : encore une « sale » faille dans le noyau Linux",
+      "source": "Next",
+      "type_source": "presse",
+      "langue": "fr",
+      "date": "2026-12-17",
+      "ajoute_le": "2026-12-21",
+      "lien": "https://next.ink/274561/passer-root-en-un-clin-doeil-encore-une-sale-faille-dans-le-noyau-linux/",
+      "resume": "La faille « Dirty Wrap » (CVE-2026-145930), dans le module TLS du noyau Linux, permet à un utilisateur local de modifier le programme « su » en mémoire et d'obtenir les droits root, sur tous les noyaux depuis 2018. Il faut déjà avoir un compte sur la machine, mais elle reste dangereuse pour les machines partagées. Des correctifs existent et un code d'exploitation est en ligne.",
+      "retenu": "",
+      "archive": false
+    },
+    {
+      "sujet": "ia",
+      "titre": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
+      "source": "LeMagIT",
+      "type_source": "presse",
+      "langue": "fr",
+      "date": "2026-12-16",
+      "ajoute_le": "2026-12-21",
+      "lien": "https://www.lemagit.fr/actualites/366656012/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-senior",
+      "resume": "Les agents d'IA reprennent le travail des débutants dans les centres de surveillance de la sécurité (SOC). Selon un rapport cité, 87 % des responsables interrogés ont modifié leurs postes de niveau 1 à cause de l'IA. Certains craignent que les juniors perdent leur terrain d'apprentissage, d'autres y voient une carrière plus saine.",
+      "retenu": "",
+      "archive": false
+    },
+    {
+      "sujet": "ia",
+      "titre": "SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer",
+      "source": "IT-Connect",
+      "type_source": "presse",
+      "langue": "fr",
+      "date": "2026-12-17",
+      "ajoute_le": "2026-12-21",
+      "lien": "https://www.it-connect.fr/skillspector-auditer-securite-skills-agents-ia/",
+      "resume": "Installer un « skill » tiers sur un agent IA revient à confier du code à un inconnu, et une partie de ces skills est vulnérable ou malveillante. L'article présente SkillSpector, un outil open source de NVIDIA qui les analyse, et le teste sur des skills malveillants.",
+      "retenu": "Ces « skills » sont partout sur internet et les réseaux sociaux depuis quelques temps, et je m'en suis toujours méfié. Installer un skill trouvé sur internet, c'est faire confiance à un inconnu. L'article démontre qu'une partie de ces skills sont vulnérables et/ou malveillants, donc c'était justifié. En entreprise, je pense qu'il faut absolument encadrer ça avec une liste de skills validés et une analyse avant installation, avec des outils comme justement SkillSpector par exemple.",
+      "archive": false
+    },
+    {
+      "sujet": "infra",
+      "titre": "December 2026 Updates #1 for XCP-ng 8.3 LTS",
+      "source": "XCP-ng",
+      "type_source": "editeur",
+      "langue": "en",
+      "date": "2026-12-15",
+      "ajoute_le": "2026-12-21",
+      "lien": "https://xcp-ng.org/blog/2026/12/15/december-2026-updates-1-for-xcp-ng-8-3-lts/",
+      "resume": "Les mises à jour de décembre de XCP-ng 8.3 LTS corrigent des failles de l'hyperviseur Xen et du noyau d'administration, des défauts de stockage, et l'affichage de plus de 64 processeurs sur les VM Windows. Un redémarrage des hôtes est nécessaire. Avant la mise à jour, une VM avec un réglage de console série non supporté ne démarrera plus. Article d'éditeur sur son propre produit.",
+      "retenu": "",
+      "archive": false
+    },
+    {
+      "sujet": "infra",
+      "titre": "XCP-ng 9.0 Alpha",
+      "source": "XCP-ng",
+      "type_source": "editeur",
+      "langue": "en",
+      "date": "2026-12-18",
+      "ajoute_le": "2026-12-21",
+      "lien": "https://xcp-ng.org/blog/2026/12/18/xcp-ng-9-0-alpha/",
+      "resume": "Première version alpha de XCP-ng 9.0, qui n'est pas prête pour la production : XCP-ng 8.3 LTS reste la version à utiliser. Il n'y a pas de mise à niveau depuis la 8.3 pour l'instant, seulement des installations neuves en mode UEFI, avec SSH désactivé par défaut. Les VM peuvent migrer à chaud de la 8.3 vers la 9.0, mais pas dans l'autre sens. Article d'éditeur sur son propre produit.",
+      "retenu": "",
       "archive": false
     }
   ]
