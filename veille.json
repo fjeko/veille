@@ -595,7 +595,7 @@
       "ajoute_le": "2026-12-21",
       "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
       "resume": "Le CERT-FR signale une faille (CVE-2026-152654) qui permet à un attaquant distant sans identifiant de contourner l'authentification de la console de gestion des appareils SonicWall SMA 1000. Il peut alors lire la configuration et, si SSH est accessible, prendre le contrôle du système. SonicWall a connaissance de tentatives d'exploitation, et le CERT-FR rappelle que l'interface de gestion ne doit jamais être joignable depuis Internet.",
-      "retenu": "",
+      "retenu": "L'alerte rappelle de vérifier les traces d'une éventuelle compromission, il ne faut donc pas juste se contenter d'installer le correctif. Le patch empêche une nouvelle attaque mais ne supprime pas pour autant ce qu'un pirate a déjà pu laisser sur l'appareil. La bonne pratique est de toujours contrôler les journaux et la configuration après une mise à jour, même si on pense être au point.",
       "archive": false
     },
     {
@@ -647,7 +647,7 @@
       "ajoute_le": "2026-12-21",
       "lien": "https://www.it-connect.fr/skillspector-auditer-securite-skills-agents-ia/",
       "resume": "Installer un « skill » tiers sur un agent IA revient à confier du code à un inconnu, et une partie de ces skills est vulnérable ou malveillante. L'article présente SkillSpector, un outil open source de NVIDIA qui les analyse, et le teste sur des skills malveillants.",
-      "retenu": "",
+      "retenu": "Ces « skills » sont partout sur internet et les réseaux sociaux depuis quelques temps, et je m'en suis toujours méfié. Installer un skill trouvé sur internet, c'est faire confiance à un inconnu. L'article démontre qu'une partie de ces skills sont vulnérables et/ou malveillants, donc c'était justifié. En entreprise, je pense qu'il faut absolument encadrer ça avec une liste de skills validés et une analyse avant installation, avec des outils comme justement SkillSpector par exemple.",
       "archive": false
     },
     {
